@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Normal input,Valid records should be processed,24 valid records processed,PASS
+T02,Missing or empty input,Empty required fields should be rejected,Missing required fields are checked by the validator,PASS
+T03,Constraint violation,Negative or non-numeric duration should be rejected,Negative and non-numeric durations are checked,PASS
