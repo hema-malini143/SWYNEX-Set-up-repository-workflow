@@ -1,0 +1,5 @@
+run_id,stage,status,duration_seconds,version
+RUN-T03-001,processing,open,45,Version 1
+RUN-T03-002,shipped,closed,-10,Version 2
+RUN-T03-003,complete,open,abc,Version 3
+RUN-T03-004,received,pending,60,Version 4
